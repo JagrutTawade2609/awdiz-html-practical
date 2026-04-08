@@ -1,0 +1,72 @@
+.navbar{
+    display: flex;
+
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-bottom: 1px black solid;
+    border-radius: 8px;
+}
+.logo{
+    background: yellow;
+    padding: 10px 40px;
+    border-radius: 8px;
+}
+.search input{
+    flex:1;
+    padding: 10px 15px;
+    border: 1px solid rgb(140, 219, 255);
+    border-radius: 8px;
+}
+.search button{
+    padding: 10px 20px;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.products{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.price{
+    color: green;
+}
+.card{
+    width: 30%;
+    border: 1px black solid;
+    border-radius: 8px;
+    padding: 10px;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+.footer-content{
+    cursor: pointer;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (max-width: 768px){
+    .navbar{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .products{
+        flex-direction: column;
+    }
+    .card{
+        width: 100%;
+    }
+    .container{
+        flex-direction: column;
+    }
+}
+
